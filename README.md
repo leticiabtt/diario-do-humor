@@ -1,54 +1,26 @@
-# diario-do-humor
-Programa em Python que registra o humor durante sete dias e exibe um resumo semanal. 
-# 🌸 Diário do Humor 🌸
+# Diário do Humor
 
-print("=" * 40)
-print("       🌸 DIÁRIO DO HUMOR 🌸")
-print("=" * 40)
+Programa em Python que registra o humor durante sete dias e exibe um resumo da semana.
 
-nome = input("\nQual é o seu nome? ")
+Projeto Integrador - Laboratório de Programação (UNISA)
+Autora: Letícia Oliveira Bittencourt - RA 6071228
+Orientador: Fabio Fertz de Almeida
 
-humores = []
+## Como executar
 
-for dia in range(1, 8):
+1. Instale o Python 3.
+2. Baixe o arquivo `diario_humor.py` deste repositório.
+3. No terminal, na pasta do arquivo, rode: `python3 diario_humor.py`
+4. Digite seu nome e escolha uma opção de 1 a 5 para cada dia.
 
-    print(f"\n📅 DIA {dia}")
-    print("-" * 30)
+## Opções de humor
 
-    print("Como você está se sentindo?")
-    print("1 - 😊 Feliz")
-    print("2 - 😐 Normal")
-    print("3 - 😢 Triste")
-    print("4 - 😡 Irritado")
-    print("5 - 😴 Cansado")
+| Opção | Humor    |
+|-------|----------|
+| 1     | Feliz    |
+| 2     | Normal   |
+| 3     | Triste   |
+| 4     | Irritado |
+| 5     | Cansado  |
 
-    opcao = input("\nEscolha uma opção (1-5): ")
-
-    if opcao == "1":
-        humor = "Feliz 😊"
-
-    elif opcao == "2":
-        humor = "Normal 😐"
-
-    elif opcao == "3":
-        humor = "Triste 😢"
-
-    elif opcao == "4":
-        humor = "Irritado 😡"
-
-    elif opcao == "5":
-        humor = "Cansado 😴"
-
-    else:
-        humor = "Não identificado"
-
-    humores.append(humor)
-
-print("\n" + "=" * 40)
-print(f"💗 RESUMO DA SEMANA DE {nome.upper()}")
-print("=" * 40)
-
-for dia, humor in enumerate(humores, start=1):
-    print(f"Dia {dia}: {humor}")
-
-print("\n🌷 Obrigada por usar o Diário do Humor!")
+Qualquer outra entrada é registrada como "Não identificado".
